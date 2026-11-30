@@ -1,0 +1,120 @@
+<!-- 주석 comment-->
+<!-- 태그 
+    <태그명></태그명>
+    <태그명 /> 
+    -->
+<html lang="ko">
+  <!-- <head> 메타 정보와 타이트 -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>나의 블로그</title>
+  </head>
+  <!-- <body> 실제로 콘텐츠를 표현하는 영역-->
+  <body>
+    <h1>나의 블로그 제목</h1>
+    <p><img src="./images/luna.png" alt="내 사진" width="100"</p>
+    <!-- <p><video src="https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4"
+        width="600"
+        autoplay
+        muted
+        loop></video></p>
+    <p> -->
+        <ol type="a">
+            <li>Git & Github</li>
+            <li>Python</li>
+            <li>Docker</li>
+        </ol>
+        <ul>
+            <li><a href="https://ko.wikipedia.org/" target="_blank">Database</a></li>
+            <li>ML</li>
+        </ul>
+    </p>
+
+    <p>
+
+    <hr>
+    <p>
+        <h2>회원가입</h2>
+        <!--
+            Get Method
+            user_id = "zack"
+            grade = "VIP"
+            
+            http://URL/api/login?user_id=zack&grade=VIP
+
+            POST Method
+            http://URL/api/login
+            -->
+        <form action="#" method="get">
+            <p>
+                <label for="userNameID">이름*</label>
+                <input type="text" id="userName" name="userName" placeholder="이름을 입력하세요(최대 20자)" required>
+                <p>
+                    <label for="passwordID">비밀번호*</label>
+                    <input type="password" id="passwordID" name="pwd" required>
+                </p>
+                <!-- 라디오버튼 -->
+                <p>
+                    <lable for="male">남성</lable>
+                    <input type="radio" id="male" name="gender" value="M"
+                    <lable for="female">여성</lable>
+                    <input type="radio" id="female" name="gender" value="F"
+                </p>
+                <!-- 체크박스 -->
+                 <p>
+                    <span>관심 기술 스택(중복가능)</span>
+                    <label for="tech1">Database</label>
+                    <input type="checkbox" id="tech1" name="techStack" value="database">
+                    <label for="tech2">python</label>
+                    <input type="checkbox" id="tech2" name="techStack" value="python">
+                    <label for="tech3">Next.js</label>
+                    <input type="checkbox" id="tech3" name="techStack" value="Next.js">
+                 </p>
+
+                 <p>
+                    <label for="emailDomain">이메일 선택:</label>
+                    <select id="emailDamain" name="emailDomain">
+                        <option value="naver.com">naver.com</option>
+                        <option value="gmail.com" selected>gmail.com</option>
+                    </select>
+                    </p>
+                    <p>
+                        <label for=""intro>자기소개</label>
+                        <textarea id="intro" name="intro" rows="5" cols="30" placeholder="자기소개 입력해주세요."></textarea>
+                    </p>
+                    <p>
+                        <input type="email" id="email" name="email">
+                        <input type="number" id="age" name="age">   
+                    </p>
+
+                    <p>
+                        <input type="date" name="joinDate">
+                    </p>
+                 </p>
+                <p>
+                    <button type="submit">가입</button>
+                </p>
+            </p>
+
+            
+        </form>
+    </p>
+    <!-- 테이블 -->
+     <table border="2">
+        <!-- 제목 -->
+        <tr>
+            <th>이름</th>
+            <th>점수</th>
+        </tr>
+        <tr>
+            <td>홍길동</td>
+            <td>70</td>
+        </tr>
+                <tr>
+            <td>이몽룡</td>
+            <td>90</td>
+        </tr>
+    </table>
+  </body>
+</html>
