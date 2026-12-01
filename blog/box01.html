@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Box</title>
+    <style>
+      .box {
+        box-sizing: content-box;
+        width: 200px;
+        background: #bfdbfe;
+        padding: 20px;
+        border: 4px solid #1d64b0;
+        margin: 30px;
+      }
+
+      .fit {
+        box-sizing: border-box;
+        width: 200px;
+        background: #bfdbfe;
+        padding: 20px;
+        border: 4px solid #1d64b0;
+        margin: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">내용(content)</div>
+    <div class="fit">border-box</div>
+  </body>
+</html>
