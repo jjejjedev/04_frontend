@@ -1,0 +1,29 @@
+body {
+  background-color: #d6d3cc;
+  color: #243b32;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 20px;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.profile-grid > section,
+#관심사,
+#취미,
+#반려동물 {
+  background-color: #fffaf2;
+  padding: 20px;
+  border-radius: 12px;
+}
