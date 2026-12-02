@@ -1,0 +1,5 @@
+- Javascript : HTML 웹브라우저에서 실행하는 유일한 프로그램 언어
+- Google V8 엔진 - 실행속도, 최적화 / Web Browser
+- Node.js /V8 - 로컬환경 실행 모듈
+- Ajax
+- ES2015(ES6)
