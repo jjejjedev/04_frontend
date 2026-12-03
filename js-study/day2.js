@@ -134,7 +134,7 @@ console.clear();
 const user = {
     name: "유지혜",
     age: 30,
-    skills: ["HTML", "Javascript", "DB"]
+    skills: ["HTML", "JavaScript", "DB"]
 };
 
 // 값 -> JSON 문자열 변경 : stringity (직렬화 Serialize)
