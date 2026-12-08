@@ -1,20 +1,35 @@
 // 메뉴 카드 컴포넌트(Compunent)
+import type { Menu } from "./types";
 
-export default function MenuCard() {
-    // 화면에 표시할 메뉴 이름 변수
-    const name: string = "아메리카노";
+// 이 컴포넌트가 받는 props 정의
+type MenuCardProps = {
+    // 메뉴 정보
+    menu: Menu;
+    // 담기 버튼 클릭하면 App에게 장바구니에 담았다는 것을 알릴 함수
+    onAdd: (menu: Menu) => void;
+}
 
-    // 카드 디자인 JSX(Javascript XML) 문법을 사용할 수 있는 tsx
+
+export default function MenuCard({ menu, onAdd }: MenuCardProps) {
+
+    // 카드 디자인 
+    // JSX(Javascript XML) 문법을 사용할 수 있는 tsx
     return (
         <article className="rounded-2xl bg-white p-5 shadow-sm">
             {/* 메뉴 그림 */}
-            <div className="mb-4 rounded-xl bg-amber-100 p-8 text-center text-4xl">☕</div>
+            <div className="mb-4 rounded-xl bg-amber-100 p-8 text-center text-4xl">
+                {menu.category === "coffee" ? "☕" : "🍵"}
+            </div>
             {/* 메뉴 이름은 {name} 변수로 출력 */}
-            <h2 className="text-xl font-bold">{name}</h2>
-            <p className="mt-2 text-stone-500">3,000원</p>
-            {/* 장바구니 담기 버튼 */}
-            <button className="mt-4 w-full rounded-xl bg-stone-900 p-3 font-semibold text-white hover:bg-stone-700">
+            <h2 className="text-xl font-bold">{menu.name}</h2>
+            <p className="mt-2 text-stone-500">{menu.price.toLocaleString()}</p>
+            {/* 담기 버튼을 클릭하면 onAdd 함수를 호출 (파라메터는 메뉴정보) */}
+            <button className="cursor-pointer mt-4 w-full rounded-xl bg-stone-900 p-3 font-semibold text-white hover:bg-stone-700"
+                onClick={() => onAdd(menu)}>
+
                 담기
+
+
             </button>
         </article>
     );
