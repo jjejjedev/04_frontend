@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "아이스 아메리카노", "price": 3000, "category": "coffee" },
+  { "id": 2, "name": "모카", "price": 4500, "category": "coffee" },
+  { "id": 3, "name": "아이스티", "price": 4000, "category": "tea" }
+]
