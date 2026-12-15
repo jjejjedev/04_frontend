@@ -6,6 +6,10 @@ import LikeButton from "@/components/LikeButton";
 
 export default async function PostPage({ params }: PageProps<"/posts/[id]">) {
   const { id } = await params; // URL의 id값
+
+  // 임시로 오류 발생 id=500
+  // if (id === "500") throw new Error("오류 테스트");
+
   // DB에서 세부 데이터 Fetch 로직 실행
   return (
     <div>
@@ -14,3 +18,10 @@ export default async function PostPage({ params }: PageProps<"/posts/[id]">) {
     </div>
   );
 }
+// Form 태그
+/**
+ *
+ *
+ *
+ *
+ */
