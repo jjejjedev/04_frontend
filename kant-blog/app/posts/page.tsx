@@ -1,8 +1,8 @@
-import { getPosts } from "@/lib/posts";
+import { getPost, getPosts } from "@/lib/posts";
 import Link from "next/link";
 
 export default async function PostsPage() {
-  await new Promise((resolve) => setTimeout(resolve, 500));
+  // await new Promise((resolve) => setTimeout(resolve, 500));
 
   //   useEffect(함수, [배열]);
 
@@ -11,7 +11,7 @@ export default async function PostsPage() {
 
   return (
     <div>
-      <h1>게시글 목록</h1>
+      <h1>게시글 목록: </h1>
       {/* 결과가 없을 때 안내문구 표시 */}
       {posts.length === 0 && <p>게시글이 없습니다.</p>}
       <ul>
