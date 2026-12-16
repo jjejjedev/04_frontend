@@ -4,3 +4,10 @@ export type Post = {
   title: string;
   content: string;
 };
+
+export type Member = {
+  id: number;
+  email: string;
+  name: string;
+  created_at: Date;
+};
